@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Guma Gumalu A/C Family Restaurant | ఘుమ ఘుమలు — Badvel</title>
-  <meta name="description" content="Guma Gumalu A/C Family Restaurant (ఘుమ ఘుమలు) in Badvel. Authentic Chicken Lollipop Biryani, Mutton Dum Biryani, Sunday Special Chitti Muthyala Biryani, Family A/C Dining & Catering." />
+  <meta name="description" content="Guma Gumalu A/C Family Restaurant (ఘుమ ఘుమలు) in Badvel. Chicken Lollipop Biryani, Chicken 555, Mutton Dum Biryani, Sunday Special Chitti Muthyala Biryani, A/C Family Dining & Catering." />
 
-  <!-- Google Fonts: Cinzel Decorative, Plus Jakarta Sans & Noto Sans Telugu -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Telugu:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -27,21 +27,19 @@
             telugu: ['Noto Sans Telugu', 'sans-serif'],
           },
           colors: {
-            ivory: '#FFFDF8',
-            cream: '#FFF7E8',
-            sand: '#F6E8CE',
-            saffron: '#D97706',
-            gold: '#F59E0B',
-            spice: '#C2410C',
-            chili: '#B91C1C',
-            herb: '#15803D',
-            ink: '#291D14',
-            muted: '#6B5647'
+            obsidian: '#0B0806',
+            espresso: '#160E09',
+            mahogany: '#23160E',
+            roast: '#322014',
+            gold: '#E5A93B',
+            goldlight: '#F7D07A',
+            spice: '#D95D24',
+            cream: '#F6EDE3',
+            taupe: '#B8A696'
           },
           boxShadow: {
-            '3d': '0 20px 40px -15px rgba(180, 83, 9, 0.18), 0 8px 16px -8px rgba(41, 29, 20, 0.08)',
-            '3d-hover': '0 30px 60px -12px rgba(194, 65, 12, 0.28), 0 12px 24px -8px rgba(217, 119, 6, 0.18)',
-            'gold-glow': '0 0 0 3px rgba(245, 158, 11, 0.35), 0 22px 45px -10px rgba(217, 119, 6, 0.35)',
+            '3d-dark': '0 24px 48px -12px rgba(0, 0, 0, 0.85), 0 0 24px -6px rgba(229, 169, 59, 0.16)',
+            'gold-glow': '0 0 0 2px rgba(229, 169, 59, 0.55), 0 25px 55px -10px rgba(229, 169, 59, 0.35)',
           }
         }
       }
@@ -49,50 +47,45 @@
   </script>
 
   <style>
-    :root {
-      --bg-ivory: #FFFDF8;
-      --bg-cream: #FFF7E8;
-      --accent-saffron: #D97706;
-      --accent-spice: #C2410C;
-    }
-
     body {
-      background-color: var(--bg-ivory);
-      color: #291D14;
+      background-color: #0B0806;
+      color: #F6EDE3;
       overflow-x: hidden;
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* Subtle Royal Silk Pattern Background */
-    .royal-pattern {
-      background-image:
-        radial-gradient(circle at 15% 15%, rgba(251, 191, 36, 0.16) 0%, transparent 42%),
-        radial-gradient(circle at 85% 20%, rgba(234, 88, 12, 0.10) 0%, transparent 45%),
-        radial-gradient(circle at 50% 85%, rgba(245, 158, 11, 0.12) 0%, transparent 50%);
+    /* Rich Blended Espresso Brown & Obsidian Black Luxury Canvas */
+    .luxury-brown-black-bg {
+      background:
+        radial-gradient(circle at 18% 12%, rgba(92, 51, 23, 0.38) 0%, transparent 45%),
+        radial-gradient(circle at 85% 22%, rgba(120, 63, 24, 0.28) 0%, transparent 48%),
+        radial-gradient(circle at 50% 60%, rgba(56, 32, 16, 0.42) 0%, transparent 55%),
+        linear-gradient(165deg, #090605 0%, #180F09 38%, #1F130B 68%, #0B0705 100%);
     }
 
-    /* 3D Perspective Containers */
+    .glass-mahogany {
+      background: linear-gradient(145deg, rgba(38, 24, 15, 0.88) 0%, rgba(20, 12, 8, 0.94) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    /* 3D Perspective & Tilt Cards */
     .perspective-stage {
       perspective: 1200px;
     }
 
     .tilt-card {
       transform-style: preserve-3d;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
       will-change: transform;
     }
 
-    .tilt-card-inner {
-      transform: translateZ(24px);
-    }
-
-    /* Floating 3D Plate Animation */
     @keyframes float3D {
       0%, 100% {
         transform: translateY(0px) rotateX(4deg) rotateY(-4deg) rotateZ(0deg);
       }
       50% {
-        transform: translateY(-12px) rotateX(-3deg) rotateY(5deg) rotateZ(1.5deg);
+        transform: translateY(-10px) rotateX(-3deg) rotateY(5deg) rotateZ(1.5deg);
       }
     }
 
@@ -107,10 +100,26 @@
     }
 
     .animate-ring-spin {
-      animation: slowSpin 26s linear infinite;
+      animation: slowSpin 28s linear infinite;
     }
 
-    /* Touch Ripple / Press Feedback */
+    /* Floating Golden Spice Embers */
+    @keyframes riseEmber {
+      0% { transform: translateY(0) scale(1); opacity: 0; }
+      30% { opacity: 0.75; }
+      100% { transform: translateY(-140px) scale(0.4); opacity: 0; }
+    }
+    .ember {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #F7D07A 0%, #D95D24 100%);
+      pointer-events: none;
+      animation: riseEmber 6s ease-in infinite;
+    }
+
+    /* Touch Pop Effect */
     .touch-pop {
       transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
     }
@@ -122,7 +131,7 @@
     .dropdown-panel {
       display: grid;
       grid-template-rows: 0fr;
-      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+      transition: grid-template-rows 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
       opacity: 0;
     }
     .dropdown-panel.open {
@@ -133,108 +142,142 @@
       overflow: hidden;
     }
 
-    /* Sunday Live Shimmer Effect */
-    @keyframes goldShimmer {
+    /* Scroll Reveal Visual Entrance */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Sunday Live Gold Shimmer on Dark Brown */
+    @keyframes darkGoldShimmer {
       0% { background-position: -200% center; }
       100% { background-position: 200% center; }
     }
-    .sunday-live-banner {
-      background: linear-gradient(110deg, #FFF7E8 15%, #FDE68A 35%, #FFFBEB 50%, #FDE68A 65%, #FFF7E8 85%);
+    .sunday-dark-banner {
+      background: linear-gradient(115deg, #1E130B 15%, #3B2412 38%, #4F3118 50%, #3B2412 62%, #1E130B 85%);
       background-size: 200% auto;
-      animation: goldShimmer 4.5s linear infinite;
+      animation: darkGoldShimmer 4.5s linear infinite;
     }
 
-    /* Hide scrollbar for horizontal chips */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 
-<body class="font-sans antialiased royal-pattern selection:bg-amber-200 selection:text-ink">
+<body class="font-sans antialiased luxury-brown-black-bg selection:bg-amber-500/30 selection:text-goldlight">
 
-  <!-- TOP LIVE STATUS & QUICK ACTION BAR -->
-  <div class="bg-gradient-to-r from-amber-600 via-orange-600 to-amber-600 text-white text-xs sm:text-sm py-2 px-4 shadow-sm">
+  <!-- TOP LIVE STATUS & QUICK CONTACT RIBBON -->
+  <div class="bg-gradient-to-r from-obsidian via-roast to-obsidian border-b border-amber-500/25 text-cream text-xs sm:text-sm py-2 px-4">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2 font-medium">
-        <span id="live-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-300 animate-pulse"></span>
-        <span id="live-hours-text">Open Daily: 11:00 AM – 10:30 PM • Badvel, AP</span>
+        <span id="live-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span id="live-hours-text" class="text-taupe">Open Daily: 11:00 AM – 10:30 PM • Badvel, AP</span>
       </div>
       <div class="flex items-center gap-3">
         <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu%20Restaurant!%20I%20would%20like%20to%20place%20an%20order."
            target="_blank" rel="noopener"
-           class="inline-flex items-center gap-1.5 bg-white/20 hover:bg-white/30 px-2.5 py-0.5 rounded-full font-semibold transition">
-          <i class="fa-brands fa-whatsapp text-emerald-200"></i>
+           class="inline-flex items-center gap-1.5 bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/35 text-emerald-300 px-3 py-0.5 rounded-full font-semibold transition">
+          <i class="fa-brands fa-whatsapp"></i>
           <span>WhatsApp: 90522 22525</span>
         </a>
-        <a href="tel:+919666077787" class="hidden sm:inline-flex items-center gap-1 hover:underline font-medium">
-          <i class="fa-solid fa-phone text-amber-200"></i> 096660 77787
+        <a href="tel:+919666077787" class="hidden sm:inline-flex items-center gap-1 text-goldlight hover:underline font-medium">
+          <i class="fa-solid fa-phone text-gold"></i> 096660 77787
         </a>
       </div>
     </div>
   </div>
 
-  <!-- STICKY GLASSMORPHIC NAVIGATION WITH DROPDOWNS -->
-  <header class="sticky top-0 z-50 bg-ivory/90 backdrop-blur-xl border-b border-amber-200/70 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between">
+  <!-- STICKY GLASSMORPHIC HEADER WITH MULTI-LEVEL DROPDOWNS -->
+  <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-xl border-b border-amber-500/20 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
       <!-- Brand Identity -->
       <a href="#home" class="flex items-center gap-3 group">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 via-orange-600 to-red-600 p-0.5 shadow-md group-hover:rotate-6 transition-transform">
-          <div class="w-full h-full bg-ivory rounded-[14px] flex items-center justify-center">
-            <span class="font-display font-extrabold text-xl bg-gradient-to-br from-orange-600 to-amber-600 bg-clip-text text-transparent">GG</span>
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-gold via-spice to-amber-700 p-0.5 shadow-md group-hover:rotate-6 transition-transform">
+          <div class="w-full h-full bg-espresso rounded-[14px] flex items-center justify-center">
+            <span class="font-display font-black text-xl bg-gradient-to-br from-goldlight to-gold bg-clip-text text-transparent">GG</span>
           </div>
         </div>
         <div>
           <div class="flex items-center gap-1.5">
-            <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-ink leading-none">GUMA GUMALU</span>
-            <span class="hidden md:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">A/C Family</span>
+            <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-cream leading-none">GUMA GUMALU</span>
+            <span class="hidden md:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-goldlight border border-amber-500/35">A/C Family</span>
           </div>
-          <p class="font-telugu text-xs sm:text-sm font-bold text-spice leading-tight">ఘుమ ఘుమలు A / C ఫ్యామిలీ రెస్టారెంట్</p>
+          <p class="font-telugu text-xs sm:text-sm font-bold text-gold leading-tight">ఘుమ ఘుమలు A / C ఫ్యామిలీ రెస్టారెంట్</p>
         </div>
       </a>
 
-      <!-- Desktop Menu with Interactive Dropdown -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink">
-        <a href="#home" class="hover:text-spice transition">Home</a>
+      <!-- Desktop Menu with Interactive Dropdowns -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-cream/90">
+        <a href="#home" class="hover:text-goldlight transition">Home</a>
 
-        <!-- Menu Dropdown Trigger -->
+        <!-- Dropdown 1: Royal Menu Categories -->
         <div class="relative group">
-          <button type="button" class="inline-flex items-center gap-1.5 hover:text-spice transition py-2">
+          <button type="button" class="inline-flex items-center gap-1.5 hover:text-goldlight transition py-2">
             <span>Royal Menu</span>
-            <i class="fa-solid fa-chevron-down text-[11px] transition-transform duration-300 group-hover:rotate-180 text-amber-600"></i>
+            <i class="fa-solid fa-chevron-down text-[11px] transition-transform duration-300 group-hover:rotate-180 text-gold"></i>
           </button>
-          <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-200 z-50">
-            <div class="bg-white rounded-2xl shadow-3d border border-amber-200/80 p-2.5 space-y-1">
-              <a href="#sunday-special" onclick="filterMenu('sunday')" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-amber-50 text-ink transition">
-                <span class="flex items-center gap-2"><i class="fa-solid fa-crown text-amber-500"></i> Sunday Chitti Muthyala</span>
-                <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Special</span>
+          <div class="absolute left-0 top-full pt-2 w-72 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-250 z-50">
+            <div class="glass-mahogany rounded-2xl shadow-3d-dark border border-amber-500/30 p-2.5 space-y-1">
+              <a href="#sunday-special" onclick="filterMenu('sunday')" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
+                <span class="flex items-center gap-2.5"><i class="fa-solid fa-crown text-gold"></i> Sunday Chitti Muthyala</span>
+                <span class="text-[10px] font-bold bg-amber-500/20 text-goldlight px-2 py-0.5 rounded-full border border-amber-400/30">Special</span>
               </a>
-              <a href="#menu" onclick="filterMenu('biryani')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-50 text-ink transition">
+              <a href="#menu" onclick="filterMenu('biryani')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
                 <i class="fa-solid fa-bowl-food text-spice"></i> Signature Dum Biryanis
               </a>
-              <a href="#menu" onclick="filterMenu('starters')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-50 text-ink transition">
-                <i class="fa-solid fa-fire-flame-curved text-red-600"></i> Chicken 555 & Army Chicken
+              <a href="#menu" onclick="filterMenu('starters')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
+                <i class="fa-solid fa-fire-flame-curved text-amber-400"></i> Chicken 555 &amp; Army Chicken
               </a>
-              <a href="#menu" onclick="filterMenu('breads')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-50 text-ink transition">
-                <i class="fa-solid fa-bread-slice text-amber-700"></i> Butter Naan & Curries
+              <a href="#menu" onclick="filterMenu('breads')" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
+                <i class="fa-solid fa-bread-slice text-goldlight"></i> Butter Naan &amp; Curries
               </a>
             </div>
           </div>
         </div>
 
-        <a href="#sunday-special" class="hover:text-spice transition flex items-center gap-1.5">
+        <!-- Dropdown 2: Quick Delivery & Apps -->
+        <div class="relative group">
+          <button type="button" class="inline-flex items-center gap-1.5 hover:text-goldlight transition py-2">
+            <span>Order &amp; Services</span>
+            <i class="fa-solid fa-chevron-down text-[11px] transition-transform duration-300 group-hover:rotate-180 text-gold"></i>
+          </button>
+          <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-250 z-50">
+            <div class="glass-mahogany rounded-2xl shadow-3d-dark border border-amber-500/30 p-2.5 space-y-1">
+              <a href="http://zoma.to/r/21894021" onclick="openZomatoApp(event)" target="_blank" rel="noopener"
+                 class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-red-500/15 text-cream transition">
+                <span class="flex items-center gap-2.5"><i class="fa-solid fa-utensils text-red-400"></i> Order on Zomato</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-taupe"></i>
+              </a>
+              <a href="https://play.google.com/store/search?q=Connectra&c=apps" onclick="openConnectraApp(event)" target="_blank" rel="noopener"
+                 class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
+                <span class="flex items-center gap-2.5"><i class="fa-solid fa-bolt text-gold"></i> Connectra App</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-taupe"></i>
+              </a>
+              <a href="#catering" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl hover:bg-amber-500/15 text-cream transition">
+                <i class="fa-solid fa-champagne-glasses text-emerald-400"></i> Party Catering
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sunday-special" class="hover:text-goldlight transition flex items-center gap-1.5">
           <span>Sunday Special</span>
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+          <span class="w-2 h-2 rounded-full bg-gold animate-ping"></span>
         </a>
-        <a href="#catering" class="hover:text-spice transition">Catering</a>
-        <a href="#order-apps" class="hover:text-spice transition">Zomato & Connectra</a>
-        <a href="#location" class="hover:text-spice transition">Location</a>
+        <a href="#catering" class="hover:text-goldlight transition">Catering</a>
+        <a href="#location" class="hover:text-goldlight transition">Location</a>
       </nav>
 
       <!-- Right Action Buttons -->
       <div class="flex items-center gap-2.5">
         <a href="https://wa.me/919052222525?text=Hi%20Guma%20Gumalu%20Badvel!%20I%20want%20to%20order%20food."
            target="_blank" rel="noopener"
-           class="touch-pop inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md">
+           class="touch-pop inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-md">
           <i class="fa-brands fa-whatsapp text-base"></i>
           <span class="hidden sm:inline">Order on WhatsApp</span>
           <span class="sm:hidden">Order</span>
@@ -242,124 +285,127 @@
 
         <!-- Mobile Dropdown Hamburger -->
         <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
-                class="lg:hidden touch-pop w-10 h-10 rounded-xl bg-cream border border-amber-200 flex items-center justify-center text-ink">
-          <i class="fa-solid fa-bars text-lg"></i>
+                class="lg:hidden touch-pop w-10 h-10 rounded-xl bg-mahogany border border-amber-500/30 flex items-center justify-center text-goldlight">
+          <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg transition-transform duration-300"></i>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Dropdown Navigation Drawer -->
-    <div id="mobile-nav-dropdown" class="dropdown-panel lg:hidden bg-white border-t border-amber-100 px-4">
-      <div class="dropdown-inner py-3 space-y-2 text-sm font-semibold">
-        <a href="#home" class="block px-3 py-2 rounded-xl hover:bg-cream">Home</a>
-        <a href="#sunday-special" class="block px-3 py-2 rounded-xl bg-amber-50 text-amber-900">👑 Sunday Chitti Muthyala Special</a>
-        <a href="#menu" class="block px-3 py-2 rounded-xl hover:bg-cream">Full Menu & Prices</a>
-        <a href="#order-apps" class="block px-3 py-2 rounded-xl hover:bg-cream">Zomato & Connectra Delivery</a>
-        <a href="#catering" class="block px-3 py-2 rounded-xl hover:bg-cream">Catering Services (Direct WhatsApp)</a>
-        <a href="#location" class="block px-3 py-2 rounded-xl hover:bg-cream">Google Maps & Reviews</a>
+    <!-- Mobile Smooth Dropdown Drawer -->
+    <div id="mobile-nav-dropdown" class="dropdown-panel lg:hidden bg-espresso/98 border-t border-amber-500/20 px-4">
+      <div class="dropdown-inner py-3 space-y-1.5 text-sm font-semibold">
+        <a href="#home" class="block px-3.5 py-2.5 rounded-xl hover:bg-mahogany text-cream">Home</a>
+        <a href="#sunday-special" class="block px-3.5 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-goldlight">👑 Sunday Chitti Muthyala Special</a>
+        <a href="#menu" class="block px-3.5 py-2.5 rounded-xl hover:bg-mahogany text-cream">Full Menu &amp; Prices</a>
+        <a href="#order-apps" class="block px-3.5 py-2.5 rounded-xl hover:bg-mahogany text-cream">Zomato &amp; Connectra Delivery</a>
+        <a href="#catering" class="block px-3.5 py-2.5 rounded-xl hover:bg-mahogany text-cream">Catering Services (Direct WhatsApp)</a>
+        <a href="#location" class="block px-3.5 py-2.5 rounded-xl hover:bg-mahogany text-cream">Google Maps &amp; Reviews</a>
       </div>
     </div>
   </header>
 
-  <!-- HERO SECTION: 3D REALISTIC CULINARY STAGE -->
-  <section id="home" class="relative pt-8 pb-16 sm:pt-12 sm:pb-24 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- HERO SECTION: LUXURY ESPRESSO & OBSIDIAN 3D STAGE -->
+  <section id="home" class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 overflow-hidden">
+    <!-- Floating Ambient Golden Spice Embers -->
+    <div class="ember" style="left: 12%; bottom: 10%; animation-delay: 0s;"></div>
+    <div class="ember" style="left: 34%; bottom: 18%; animation-delay: 1.8s;"></div>
+    <div class="ember" style="left: 68%; bottom: 14%; animation-delay: 3.1s;"></div>
+    <div class="ember" style="left: 86%; bottom: 22%; animation-delay: 4.4s;"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
 
         <!-- Left Editorial & Action Column -->
-        <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
-          <!-- Google Maps Verified Trust Badge -->
-          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 bg-white/90 border border-amber-200/90 px-3.5 py-1.5 rounded-full shadow-sm">
-            <span class="flex items-center gap-1 text-amber-500 font-bold text-sm">
+        <div class="lg:col-span-6 space-y-6 text-center lg:text-left reveal-up visible">
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 glass-mahogany border border-amber-500/30 px-3.5 py-1.5 rounded-full shadow-md">
+            <span class="flex items-center gap-1 text-gold font-bold text-sm">
               <i class="fa-solid fa-star"></i> 3.6
             </span>
-            <span class="text-xs text-muted font-medium">(386 Google Reviews)</span>
-            <span class="text-amber-300">•</span>
-            <span class="text-xs font-bold text-spice">₹200–400 per person</span>
-            <span class="text-amber-300">•</span>
-            <span class="text-xs font-semibold text-herb">A/C Family Hall</span>
+            <span class="text-xs text-taupe font-medium">(386 Google Reviews)</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="text-xs font-bold text-goldlight">₹200–400 per person</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="text-xs font-semibold text-emerald-400">A/C Family Hall</span>
           </div>
 
-          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-ink leading-[1.12] tracking-tight">
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-cream leading-[1.12] tracking-tight">
             Royal Dum Biryani &amp;
-            <span class="block bg-gradient-to-r from-spice via-amber-600 to-red-600 bg-clip-text text-transparent">
-              Authentic Spice Craft
+            <span class="block bg-gradient-to-r from-goldlight via-gold to-spice bg-clip-text text-transparent">
+              Velvet Spice Craft
             </span>
           </h1>
 
-          <p class="font-telugu text-lg sm:text-xl font-bold text-amber-800">
+          <p class="font-telugu text-lg sm:text-xl font-bold text-goldlight">
             ఘుమ ఘుమలాడే విందు భోజనం — మీ కుటుంబంతో కలిసి ఆస్వాదించండి!
           </p>
 
-          <p class="text-muted text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            Experience Badvel’s favorite A/C family dining destination on SH 57, Chinthaputhayapalli. Famous for aromatic <strong>Chicken Lollipop Biryani</strong>, fiery <strong>Chicken 555</strong>, <strong>Army Chicken</strong>, and our legendary <strong>Sunday Special Chitti Muthyala Mutton Dum Biryani</strong>.
+          <p class="text-taupe text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Experience Badvel’s premier A/C family dining destination on SH 57, Chinthaputhayapalli. Famous for aromatic <strong class="text-cream">Chicken Lollipop Biryani</strong>, fiery <strong class="text-cream">Chicken 555</strong>, <strong class="text-cream">Army Chicken</strong>, and our legendary <strong class="text-goldlight">Sunday Special Chitti Muthyala Mutton Dum Biryani</strong>.
           </p>
 
-          <!-- Service Mode Pills (From Google Maps) -->
+          <!-- Service Mode Pills -->
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs font-bold">
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-amber-200 text-ink shadow-sm">
-              <i class="fa-solid fa-utensils text-spice"></i> A/C Dine-in
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-mahogany border border-amber-500/25 text-cream shadow-sm">
+              <i class="fa-solid fa-utensils text-gold"></i> A/C Dine-in
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-amber-200 text-ink shadow-sm">
-              <i class="fa-solid fa-bag-shopping text-amber-600"></i> Fast Takeaway
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-mahogany border border-amber-500/25 text-cream shadow-sm">
+              <i class="fa-solid fa-bag-shopping text-spice"></i> Fast Takeaway
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-amber-200 text-ink shadow-sm">
-              <i class="fa-solid fa-motorcycle text-herb"></i> Home Delivery
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-mahogany border border-amber-500/25 text-cream shadow-sm">
+              <i class="fa-solid fa-motorcycle text-emerald-400"></i> Free Home Delivery
             </span>
-            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-amber-200 text-ink shadow-sm">
-              <i class="fa-solid fa-champagne-glasses text-red-600"></i> Event Catering
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl glass-mahogany border border-amber-500/25 text-cream shadow-sm">
+              <i class="fa-solid fa-champagne-glasses text-goldlight"></i> Event Catering
             </span>
           </div>
 
           <!-- Primary CTA Buttons -->
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
             <a href="#menu"
-               class="touch-pop inline-flex items-center gap-2.5 bg-gradient-to-r from-spice to-amber-600 hover:from-red-700 hover:to-amber-700 text-white font-bold px-6 py-3.5 rounded-2xl shadow-3d">
+               class="touch-pop inline-flex items-center gap-2.5 bg-gradient-to-r from-gold via-amber-500 to-spice text-obsidian font-extrabold px-6 py-3.5 rounded-2xl shadow-3d-dark">
               <span>Explore 3D Menu</span>
               <i class="fa-solid fa-arrow-down-short-wide"></i>
             </a>
 
             <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu%20Restaurant!%20I%20want%20to%20order%20from%20your%20menu."
                target="_blank" rel="noopener"
-               class="touch-pop inline-flex items-center gap-2.5 bg-white hover:bg-emerald-50 text-emerald-700 border-2 border-emerald-600 font-bold px-6 py-3.5 rounded-2xl shadow-sm">
-              <i class="fa-brands fa-whatsapp text-xl text-emerald-600"></i>
+               class="touch-pop inline-flex items-center gap-2.5 glass-mahogany hover:bg-emerald-950/60 text-emerald-300 border border-emerald-500/50 font-bold px-6 py-3.5 rounded-2xl shadow-sm">
+              <i class="fa-brands fa-whatsapp text-xl text-emerald-400"></i>
               <span>WhatsApp: 9052222525</span>
             </a>
           </div>
         </div>
 
         <!-- Right Interactive 3D Realistic Food Showcase -->
-        <div class="lg:col-span-6 perspective-stage">
-          <div id="hero-3d-stage" class="tilt-card relative max-w-lg mx-auto bg-gradient-to-br from-white via-cream to-sand/80 rounded-[32px] p-5 sm:p-7 border border-amber-200/90 shadow-3d">
-            <!-- Decorative Spinning Royal Halo -->
-            <div class="absolute -top-6 -right-6 w-28 h-28 rounded-full border-2 border-dashed border-amber-400/60 animate-ring-spin pointer-events-none"></div>
+        <div class="lg:col-span-6 perspective-stage reveal-up visible">
+          <div id="hero-3d-stage" class="tilt-card relative max-w-lg mx-auto glass-mahogany rounded-[32px] p-5 sm:p-7 border border-amber-500/35 shadow-3d-dark">
+            <div class="absolute -top-6 -right-6 w-28 h-28 rounded-full border-2 border-dashed border-gold/40 animate-ring-spin pointer-events-none"></div>
 
-            <!-- Interactive Dish Selector Tabs on Hero -->
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span id="hero-dish-badge" class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300">
+              <span id="hero-dish-badge" class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-goldlight border border-amber-400/35">
                 <i class="fa-solid fa-fire text-spice"></i> Maps #1 Bestseller
               </span>
-              <span class="text-xs font-semibold text-muted flex items-center gap-1">
-                <i class="fa-solid fa-hand-pointer text-amber-600"></i> Touch / Tilt 3D
+              <span class="text-xs font-semibold text-taupe flex items-center gap-1">
+                <i class="fa-solid fa-hand-pointer text-gold"></i> Touch / Tilt 3D
               </span>
             </div>
 
             <!-- Realistic 3D Floating Platter Image -->
-            <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-amber-50 to-orange-100/60 p-3 border border-amber-200/60">
-              <div class="animate-float-3d relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
+            <div class="relative rounded-2xl overflow-hidden bg-espresso p-2.5 border border-amber-500/25">
+              <div class="animate-float-3d relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3] bg-mahogany">
                 <img id="hero-dish-img"
-                     src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=85"
+                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/960px-%22Hyderabadi_Dum_Biryani%22.jpg"
+                     onerror="handleImgFallback(this)"
                      alt="Guma Gumalu Royal Dum Biryani"
                      class="w-full h-full object-cover transition-all duration-500 scale-105" />
-                <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-black/15 to-transparent"></div>
 
-                <!-- Floating Price & Dish Overlay -->
                 <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between text-white">
                   <div>
-                    <p id="hero-dish-telugu" class="font-telugu text-xs text-amber-200 font-semibold">చికెన్ లాలిపాప్ బిర్యానీ</p>
-                    <h2 id="hero-dish-title" class="font-display text-lg sm:text-xl font-bold leading-tight">Chicken Lollipop Biryani</h2>
+                    <p id="hero-dish-telugu" class="font-telugu text-xs text-goldlight font-semibold">చికెన్ లాలిపాప్ బిర్యానీ</p>
+                    <h2 id="hero-dish-title" class="font-display text-lg sm:text-xl font-bold leading-tight text-cream">Chicken Lollipop Biryani</h2>
                   </div>
-                  <div class="bg-white/95 text-ink px-3.5 py-1.5 rounded-xl font-extrabold text-base shadow-lg">
+                  <div class="bg-gradient-to-r from-gold to-amber-500 text-obsidian px-3.5 py-1.5 rounded-xl font-black text-base shadow-lg">
                     <span id="hero-dish-price">₹260</span>
                   </div>
                 </div>
@@ -369,24 +415,28 @@
             <!-- Touchable 3D Platter Switcher Thumbnails -->
             <div class="grid grid-cols-4 gap-2.5 mt-4">
               <button type="button" onclick="setHeroDish(0)"
-                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-white border-2 border-amber-500 shadow-sm text-center">
-                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=200&q=75" alt="Lollipop Biryani" class="w-full h-11 object-cover rounded-lg mb-1">
-                <span class="block text-[10px] font-bold text-ink truncate">Lollipop Biryani</span>
+                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-mahogany border-2 border-gold shadow-sm text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/320px-%22Hyderabadi_Dum_Biryani%22.jpg"
+                     onerror="handleImgFallback(this)" alt="Lollipop Biryani" class="w-full h-11 object-cover rounded-lg mb-1 bg-espresso">
+                <span class="block text-[10px] font-bold text-goldlight truncate">Lollipop Biryani</span>
               </button>
               <button type="button" onclick="setHeroDish(1)"
-                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-white/80 border border-amber-200 shadow-sm text-center">
-                <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=200&q=75" alt="Mutton Dum Biryani" class="w-full h-11 object-cover rounded-lg mb-1">
-                <span class="block text-[10px] font-bold text-ink truncate">Mutton Dum</span>
+                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-espresso/90 border border-amber-500/25 shadow-sm text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Hyderabadi_Chicken_Biryani.jpg/320px-Hyderabadi_Chicken_Biryani.jpg"
+                     onerror="handleImgFallback(this)" alt="Mutton Dum Biryani" class="w-full h-11 object-cover rounded-lg mb-1 bg-espresso">
+                <span class="block text-[10px] font-bold text-cream truncate">Mutton Dum</span>
               </button>
               <button type="button" onclick="setHeroDish(2)"
-                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-white/80 border border-amber-200 shadow-sm text-center">
-                <img src="https://images.unsplash.com/photo-1610057099443-fde8c9d509f9?auto=format&fit=crop&w=200&q=75" alt="Chicken 555" class="w-full h-11 object-cover rounded-lg mb-1">
-                <span class="block text-[10px] font-bold text-ink truncate">Chicken 555</span>
+                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-espresso/90 border border-amber-500/25 shadow-sm text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Chicken_65_%28Dish%29.jpg/320px-Chicken_65_%28Dish%29.jpg"
+                     onerror="handleImgFallback(this)" alt="Chicken 555" class="w-full h-11 object-cover rounded-lg mb-1 bg-espresso">
+                <span class="block text-[10px] font-bold text-cream truncate">Chicken 555</span>
               </button>
               <button type="button" onclick="setHeroDish(3)"
-                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-white/80 border border-amber-200 shadow-sm text-center">
-                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=200&q=75" alt="Chitti Muthyala Biryani" class="w-full h-11 object-cover rounded-lg mb-1">
-                <span class="block text-[10px] font-bold text-spice truncate">Chitti Muthyala</span>
+                      class="hero-thumb touch-pop rounded-xl p-1.5 bg-espresso/90 border border-amber-500/25 shadow-sm text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mutton_Biryani.jpg/320px-Mutton_Biryani.jpg"
+                     onerror="handleImgFallback(this)" alt="Chitti Muthyala Biryani" class="w-full h-11 object-cover rounded-lg mb-1 bg-espresso">
+                <span class="block text-[10px] font-bold text-gold truncate">Chitti Muthyala</span>
               </button>
             </div>
           </div>
@@ -396,117 +446,116 @@
     </div>
   </section>
 
-  <!-- SUNDAY SPECIAL SPOTLIGHT: CHITTI MUTHYALA MUTTON DUM BIRYANI (DYNAMIC DAY HIGHLIGHT) -->
-  <section id="sunday-special" class="py-12 sm:py-16">
+  <!-- SUNDAY SPECIAL SPOTLIGHT: CHITTI MUTHYALA MUTTON DUM BIRYANI -->
+  <section id="sunday-special" class="py-12 sm:py-16 reveal-up">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div id="sunday-wrapper" class="rounded-[32px] p-6 sm:p-10 bg-white border border-amber-200 shadow-3d transition-all duration-500">
+      <div id="sunday-wrapper" class="rounded-[32px] p-6 sm:p-10 glass-mahogany border border-amber-500/30 shadow-3d-dark transition-all duration-500">
 
-        <!-- Top Header & Live Day Status -->
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-amber-200/70">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-amber-500/20">
           <div>
             <div class="flex flex-wrap items-center gap-2.5 mb-2">
-              <span id="sunday-status-pill" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-300">
+              <span id="sunday-status-pill" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-amber-500/20 text-goldlight border border-amber-400/40">
                 <i class="fa-solid fa-calendar-day"></i>
                 <span id="sunday-pill-text">Sunday Signature Feast</span>
               </span>
-              <span class="font-telugu text-sm font-bold text-spice">ప్రతి ఆదివారం ప్రత్యేకం</span>
+              <span class="font-telugu text-sm font-bold text-gold">ప్రతి ఆదివారం ప్రత్యేకం</span>
             </div>
-            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-ink">
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-cream">
               Sunday Special: Chitti Muthyala Biryani &amp; Mutton Dum
             </h2>
-            <p id="sunday-sub-note" class="text-sm sm:text-base text-muted mt-1">
+            <p id="sunday-sub-note" class="text-sm sm:text-base text-taupe mt-1">
               Authentic short-grain fragrant Chitti Muthyala rice slow-cooked on dum with tender spices — exclusively highlighted every Sunday!
             </p>
           </div>
 
-          <!-- Demo Toggle Button so Owner/User can test Sunday Glow anytime -->
           <div class="flex items-center gap-2 self-start md:self-center">
             <button id="toggle-sunday-demo" type="button" onclick="toggleSundayPreview()"
-                    class="touch-pop inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cream hover:bg-amber-100 border border-amber-300 text-xs font-bold text-ink shadow-sm">
-              <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
+                    class="touch-pop inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-roast hover:bg-amber-900/60 border border-amber-500/40 text-xs font-bold text-goldlight shadow-sm">
+              <i class="fa-solid fa-wand-magic-sparkles text-gold"></i>
               <span id="toggle-sunday-label">Preview Sunday Highlight</span>
             </button>
           </div>
         </div>
 
-        <!-- Two Hero Sunday Special Cards -->
         <div class="grid md:grid-cols-2 gap-7 mt-8 perspective-stage">
 
-          <!-- Card 1: Famous Sunday Special Chitti Muthyala Mutton Dum Biryani -->
-          <div id="chitti-mutton-card" class="tilt-card group relative rounded-3xl bg-ivory border border-amber-200/90 overflow-hidden shadow-md hover:shadow-3d-hover">
-            <div class="relative h-64 sm:h-72 overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85"
+          <!-- Card 1: Chitti Muthyala Mutton Dum Biryani -->
+          <div id="chitti-mutton-card" class="tilt-card group relative rounded-3xl bg-espresso/95 border border-amber-500/30 overflow-hidden shadow-xl">
+            <div class="relative h-64 sm:h-72 overflow-hidden bg-mahogany">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mutton_Biryani.jpg/960px-Mutton_Biryani.jpg"
+                   onerror="handleImgFallback(this)"
                    alt="Sunday Special Chitti Muthyala Mutton Dum Biryani"
                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-black/25 to-transparent"></div>
 
               <div class="absolute top-4 left-4 flex flex-wrap gap-2">
-                <span class="sunday-card-badge px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-spice shadow">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-obsidian/90 text-goldlight border border-gold/40 shadow">
                   👑 Sunday Special
                 </span>
-                <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-500 text-white shadow">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-gold to-amber-500 text-obsidian shadow">
                   Chitti Muthyala Rice
                 </span>
               </div>
 
               <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
                 <div>
-                  <p class="font-telugu text-xs text-amber-200 font-semibold">చిట్టి ముత్యాల మటన్ దమ్ బిర్యానీ</p>
-                  <h3 class="font-display text-xl sm:text-2xl font-bold">Chitti Muthyala Mutton Dum Biryani</h3>
+                  <p class="font-telugu text-xs text-goldlight font-semibold">చిట్టి ముత్యాల మటన్ దమ్ బిర్యానీ</p>
+                  <h3 class="font-display text-xl sm:text-2xl font-bold text-cream">Chitti Muthyala Mutton Dum Biryani</h3>
                 </div>
-                <span class="bg-white text-ink font-extrabold text-lg px-3.5 py-1.5 rounded-xl shadow-lg">₹380</span>
+                <span class="bg-gold text-obsidian font-black text-lg px-3.5 py-1.5 rounded-xl shadow-lg">₹380</span>
               </div>
             </div>
 
             <div class="p-5 sm:p-6 space-y-4">
-              <p class="text-sm text-muted leading-relaxed">
+              <p class="text-sm text-taupe leading-relaxed">
                 Premium pearl-sized aromatic Chitti Muthyala rice layered with succulent marinated goat pieces, saffron milk, fried onions, and hand-ground Badvel spices sealed in traditional dum.
               </p>
               <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
-                <span class="text-xs font-bold text-herb flex items-center gap-1.5">
+                <span class="text-xs font-bold text-emerald-400 flex items-center gap-1.5">
                   <i class="fa-solid fa-circle-check"></i> Served with Mirchi Ka Salan &amp; Raita
                 </span>
                 <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu!%20I%20want%20to%20order%20Sunday%20Special%20Chitti%20Muthyala%20Mutton%20Dum%20Biryani%20(%E2%82%B9380)."
                    target="_blank" rel="noopener"
-                   class="touch-pop inline-flex items-center gap-2 bg-gradient-to-r from-spice to-amber-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow">
+                   class="touch-pop inline-flex items-center gap-2 bg-gradient-to-r from-gold to-spice text-obsidian text-xs sm:text-sm font-extrabold px-4 py-2.5 rounded-xl shadow">
                   <i class="fa-brands fa-whatsapp text-base"></i> Book on WhatsApp
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- Card 2: Royal Mutton Dum Biryani (Available Daily + Sunday Feast) -->
-          <div id="royal-mutton-card" class="tilt-card group relative rounded-3xl bg-ivory border border-amber-200/90 overflow-hidden shadow-md hover:shadow-3d-hover">
-            <div class="relative h-64 sm:h-72 overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85"
+          <!-- Card 2: Royal Mutton Dum Biryani -->
+          <div id="royal-mutton-card" class="tilt-card group relative rounded-3xl bg-espresso/95 border border-amber-500/30 overflow-hidden shadow-xl">
+            <div class="relative h-64 sm:h-72 overflow-hidden bg-mahogany">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Hyderabadi_Chicken_Biryani.jpg/960px-Hyderabadi_Chicken_Biryani.jpg"
+                   onerror="handleImgFallback(this)"
                    alt="Royal Mutton Dum Biryani Guma Gumalu Badvel"
                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-black/25 to-transparent"></div>
 
               <div class="absolute top-4 left-4 flex flex-wrap gap-2">
-                <span class="sunday-card-badge px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-ink shadow">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-obsidian/90 text-cream border border-amber-500/30 shadow">
                   🔥 Top Reviewed on Maps
                 </span>
-                <span class="px-3 py-1 rounded-full text-xs font-bold bg-red-600 text-white shadow">
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-spice text-white shadow">
                   Must Try
                 </span>
               </div>
 
               <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
                 <div>
-                  <p class="font-telugu text-xs text-amber-200 font-semibold">స్పెషల్ మటన్ దమ్ బిర్యానీ</p>
-                  <h3 class="font-display text-xl sm:text-2xl font-bold">Royal Mutton Dum Biryani</h3>
+                  <p class="font-telugu text-xs text-goldlight font-semibold">స్పెషల్ మటన్ దమ్ బిర్యానీ</p>
+                  <h3 class="font-display text-xl sm:text-2xl font-bold text-cream">Royal Mutton Dum Biryani</h3>
                 </div>
-                <span class="bg-white text-ink font-extrabold text-lg px-3.5 py-1.5 rounded-xl shadow-lg">₹340</span>
+                <span class="bg-gold text-obsidian font-black text-lg px-3.5 py-1.5 rounded-xl shadow-lg">₹340</span>
               </div>
             </div>
 
             <div class="p-5 sm:p-6 space-y-4">
-              <p class="text-sm text-muted leading-relaxed">
+              <p class="text-sm text-taupe leading-relaxed">
                 Long-grain aged basmati rice infused with tender bone-in mutton, caramelized shallots, fresh mint, and ghee-roasted cashews. One of the highest-mentioned dishes in our 386 Google reviews.
               </p>
               <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
-                <span class="text-xs font-bold text-amber-800 flex items-center gap-1.5">
+                <span class="text-xs font-bold text-goldlight flex items-center gap-1.5">
                   <i class="fa-solid fa-fire-flame-curved text-spice"></i> Available Dine-in, Takeaway &amp; Delivery
                 </span>
                 <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu!%20I%20want%20to%20order%20Royal%20Mutton%20Dum%20Biryani%20(%E2%82%B9340)."
@@ -523,78 +572,89 @@
     </div>
   </section>
 
-  <!-- FULL INTERACTIVE 3D MENU SECTION (WITH REALISTIC IMAGES, PRICES & DROPDOWN DETAILS) -->
-  <section id="menu" class="py-12 sm:py-20 bg-gradient-to-b from-cream/70 via-ivory to-cream/60 border-y border-amber-200/60">
+  <!-- FULL INTERACTIVE 3D MENU SECTION WITH DROPDOWN DETAILS -->
+  <section id="menu" class="py-12 sm:py-20 bg-gradient-to-b from-espresso/80 via-obsidian/90 to-espresso/80 border-y border-amber-500/20 reveal-up">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-      <!-- Section Heading -->
       <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-spice bg-amber-100 px-3.5 py-1 rounded-full border border-amber-200 mb-3">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-goldlight bg-amber-500/15 px-3.5 py-1 rounded-full border border-amber-500/35 mb-3">
           Google Maps Menu &amp; House Favorites • ₹200–400 Per Person
         </span>
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cream">
           Signature Menu &amp; Authentic Flavors
         </h2>
-        <p class="text-muted text-sm sm:text-base mt-2">
-          Tap any dish card for 3D motion, click <strong>"Spice &amp; Portion Info"</strong> dropdown for details, or tap <strong>Order on WhatsApp</strong> for instant preparation.
+        <p class="text-taupe text-sm sm:text-base mt-2">
+          Hover or touch any card for 3D depth, click the <strong class="text-goldlight">"Spice Level &amp; Portion Info"</strong> dropdown for details, or tap <strong class="text-emerald-400">Order on WhatsApp</strong>.
         </p>
       </div>
 
-      <!-- Category Filter Pills + Sort Dropdown -->
+      <!-- Category Filter Pills + Custom Sort Dropdown -->
       <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8">
         <div class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full sm:w-auto pb-1">
           <button type="button" onclick="filterMenu('all')" data-filter="all"
-                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-spice text-white shadow">
-            All Dishes (10)
+                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-gold to-amber-500 text-obsidian shadow">
+            All Dishes (9)
           </button>
           <button type="button" onclick="filterMenu('biryani')" data-filter="biryani"
-                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-ink border border-amber-200 hover:bg-amber-50">
+                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-mahogany text-cream border border-amber-500/25 hover:border-gold/50">
             Dum Biryanis
           </button>
           <button type="button" onclick="filterMenu('starters')" data-filter="starters"
-                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-ink border border-amber-200 hover:bg-amber-50">
+                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-mahogany text-cream border border-amber-500/25 hover:border-gold/50">
             Chicken 555 &amp; Starters
           </button>
           <button type="button" onclick="filterMenu('breads')" data-filter="breads"
-                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-ink border border-amber-200 hover:bg-amber-50">
+                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-mahogany text-cream border border-amber-500/25 hover:border-gold/50">
             Butter Naan &amp; Veg
           </button>
           <button type="button" onclick="filterMenu('sunday')" data-filter="sunday"
-                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-ink border border-amber-200 hover:bg-amber-50">
+                  class="filter-btn touch-pop whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-mahogany text-cream border border-amber-500/25 hover:border-gold/50">
             👑 Sunday Specials
           </button>
         </div>
 
-        <!-- Price / Popularity Dropdown -->
-        <div class="relative w-full sm:w-56">
-          <select id="menu-sort" onchange="sortMenuItems()"
-                  class="w-full appearance-none bg-white border border-amber-200 text-ink text-xs sm:text-sm font-bold rounded-xl px-4 py-2.5 pr-10 shadow-sm focus:outline-none focus:border-amber-500">
-            <option value="featured">Sort: Maps Popularity</option>
-            <option value="low-high">Price: Low to High</option>
-            <option value="high-low">Price: High to Low</option>
-          </select>
-          <i class="fa-solid fa-chevron-down text-xs text-amber-600 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+        <!-- Custom Interactive Dropdown for Sorting -->
+        <div class="relative w-full sm:w-60" id="custom-sort-wrapper">
+          <button type="button" onclick="toggleSortDropdown()"
+                  class="w-full flex items-center justify-between bg-mahogany border border-amber-500/35 text-cream text-xs sm:text-sm font-bold rounded-xl px-4 py-2.5 shadow-sm hover:border-gold transition">
+            <span id="sort-label">Sort: Maps Popularity</span>
+            <i id="sort-chevron" class="fa-solid fa-chevron-down text-xs text-gold transition-transform duration-300"></i>
+          </button>
+          <div id="sort-dropdown-menu" class="hidden absolute right-0 mt-2 w-full glass-mahogany border border-amber-500/35 rounded-2xl shadow-3d-dark p-1.5 z-30">
+            <button type="button" onclick="selectSort('featured', 'Sort: Maps Popularity')"
+                    class="w-full text-left px-3.5 py-2 rounded-xl text-xs font-bold text-cream hover:bg-amber-500/20">
+              Sort: Maps Popularity
+            </button>
+            <button type="button" onclick="selectSort('low-high', 'Price: Low to High')"
+                    class="w-full text-left px-3.5 py-2 rounded-xl text-xs font-bold text-cream hover:bg-amber-500/20">
+              Price: Low to High
+            </button>
+            <button type="button" onclick="selectSort('high-low', 'Price: High to Low')"
+                    class="w-full text-left px-3.5 py-2 rounded-xl text-xs font-bold text-cream hover:bg-amber-500/20">
+              Price: High to Low
+            </button>
+          </div>
         </div>
       </div>
 
-      <!-- Menu Cards Grid (Populated via JS for Clean Filtering & Sorting) -->
+      <!-- Menu Cards Grid -->
       <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 perspective-stage"></div>
 
     </div>
   </section>
 
-  <!-- ONLINE ORDERING APPS: ZOMATO & CONNECTRA DIRECT APP LAUNCHERS -->
-  <section id="order-apps" class="py-14 sm:py-20">
+  <!-- ONLINE ORDERING APPS: ZOMATO, CONNECTRA & WHATSAPP -->
+  <section id="order-apps" class="py-14 sm:py-20 reveal-up">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-spice bg-amber-100 px-3.5 py-1 rounded-full border border-amber-200 mb-3">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-goldlight bg-amber-500/15 px-3.5 py-1 rounded-full border border-amber-500/35 mb-3">
           Instant Mobile App Ordering
         </span>
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cream">
           Order Online via Zomato, Connectra &amp; WhatsApp
         </h2>
-        <p class="text-muted text-sm sm:text-base mt-2">
-          Tap below to launch your preferred delivery app directly on your phone or message our kitchen on WhatsApp for zero-commission direct delivery in Badvel.
+        <p class="text-taupe text-sm sm:text-base mt-2">
+          Tap below to launch your preferred delivery app directly on your phone or message our kitchen on WhatsApp for direct delivery in Badvel.
         </p>
       </div>
 
@@ -604,22 +664,22 @@
         <a href="http://zoma.to/r/21894021"
            onclick="openZomatoApp(event)"
            target="_blank" rel="noopener"
-           class="tilt-card touch-pop group block rounded-3xl bg-white border-2 border-red-100 hover:border-red-500 p-6 shadow-3d transition-all">
+           class="tilt-card touch-pop group block rounded-3xl glass-mahogany border border-red-500/35 hover:border-red-500 p-6 shadow-3d-dark transition-all">
           <div class="flex items-center justify-between mb-4">
             <div class="w-14 h-14 rounded-2xl bg-red-600 text-white flex items-center justify-center font-display font-black text-2xl shadow-md group-hover:scale-110 transition-transform">
               Z
             </div>
-            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-red-50 text-red-600">
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/30">
               <i class="fa-solid fa-mobile-screen-button"></i> Opens Zomato App
             </span>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-ink group-hover:text-red-600 transition">
+          <h3 class="font-display text-xl font-extrabold text-cream group-hover:text-red-400 transition">
             Order on Zomato
           </h3>
-          <p class="text-sm text-muted mt-1.5 leading-relaxed">
-            Official Zomato partner page (<span class="font-mono text-xs text-ink">zoma.to/r/21894021</span>). Track live delivery across Badvel with exclusive app offers.
+          <p class="text-sm text-taupe mt-1.5 leading-relaxed">
+            Official Zomato partner page (<span class="font-mono text-xs text-goldlight">zoma.to/r/21894021</span>). Track live delivery across Badvel with exclusive app offers.
           </p>
-          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-red-600">
+          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-red-400">
             <span>Launch Zomato Now</span>
             <i class="fa-solid fa-arrow-up-right-from-square transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
           </div>
@@ -629,22 +689,22 @@
         <a href="https://play.google.com/store/search?q=Connectra&c=apps"
            onclick="openConnectraApp(event)"
            target="_blank" rel="noopener"
-           class="tilt-card touch-pop group block rounded-3xl bg-white border-2 border-amber-100 hover:border-amber-500 p-6 shadow-3d transition-all">
+           class="tilt-card touch-pop group block rounded-3xl glass-mahogany border border-amber-500/35 hover:border-gold p-6 shadow-3d-dark transition-all">
           <div class="flex items-center justify-between mb-4">
-            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center text-2xl shadow-md group-hover:scale-110 transition-transform">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-gold to-spice text-obsidian flex items-center justify-center text-2xl shadow-md group-hover:scale-110 transition-transform">
               <i class="fa-solid fa-bolt"></i>
             </div>
-            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-amber-50 text-amber-800">
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-amber-500/15 text-goldlight border border-amber-500/30">
               <i class="fa-solid fa-motorcycle"></i> Opens Connectra App
             </span>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-ink group-hover:text-spice transition">
+          <h3 class="font-display text-xl font-extrabold text-cream group-hover:text-goldlight transition">
             Connectra Delivery Services
           </h3>
-          <p class="text-sm text-muted mt-1.5 leading-relaxed">
+          <p class="text-sm text-taupe mt-1.5 leading-relaxed">
             Order Guma Gumalu hot meals through Connectra local delivery services in Badvel. Tap to open the Connectra app directly on your device.
           </p>
-          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-spice">
+          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-gold">
             <span>Open Connectra App</span>
             <i class="fa-solid fa-arrow-up-right-from-square transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
           </div>
@@ -653,22 +713,22 @@
         <!-- 3. DIRECT WHATSAPP KITCHEN ORDERING (9052222525) -->
         <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu%20A%2FC%20Family%20Restaurant!%20I%20would%20like%20to%20place%20a%20direct%20food%20order."
            target="_blank" rel="noopener"
-           class="tilt-card touch-pop group block rounded-3xl bg-gradient-to-br from-emerald-50 via-white to-green-50 border-2 border-emerald-200 hover:border-emerald-600 p-6 shadow-3d transition-all">
+           class="tilt-card touch-pop group block rounded-3xl glass-mahogany border border-emerald-500/35 hover:border-emerald-400 p-6 shadow-3d-dark transition-all">
           <div class="flex items-center justify-between mb-4">
             <div class="w-14 h-14 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-3xl shadow-md group-hover:scale-110 transition-transform">
               <i class="fa-brands fa-whatsapp"></i>
             </div>
-            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               Direct Kitchen Line
             </span>
           </div>
-          <h3 class="font-display text-xl font-extrabold text-ink group-hover:text-emerald-700 transition">
+          <h3 class="font-display text-xl font-extrabold text-cream group-hover:text-emerald-300 transition">
             WhatsApp: +91 90522 22525
           </h3>
-          <p class="text-sm text-muted mt-1.5 leading-relaxed">
+          <p class="text-sm text-taupe mt-1.5 leading-relaxed">
             Send your order, table booking, or custom spice instructions directly to our WhatsApp desk for fastest service in Badvel.
           </p>
-          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-emerald-700">
+          <div class="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-emerald-400">
             <span>Chat on 9052222525</span>
             <i class="fa-solid fa-arrow-up-right-from-square transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
           </div>
@@ -678,43 +738,59 @@
     </div>
   </section>
 
-  <!-- CATERING SERVICES SECTION WITH DIRECT WHATSAPP QUOTE BUILDER -->
-  <section id="catering" class="py-14 sm:py-20 bg-gradient-to-br from-cream via-sand/50 to-ivory border-y border-amber-200/80">
+  <!-- CATERING SERVICES SECTION WITH DIRECT WHATSAPP & FAQ DROPDOWNS -->
+  <section id="catering" class="py-14 sm:py-20 bg-gradient-to-br from-espresso via-mahogany/70 to-obsidian border-y border-amber-500/20 reveal-up">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
 
-        <!-- Left Catering Info -->
+        <!-- Left Catering Info + Smooth Dropdown Accordions -->
         <div class="lg:col-span-6 space-y-5">
-          <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300">
-            <i class="fa-solid fa-utensils text-spice"></i> Grand Event &amp; Party Catering
+          <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-amber-500/15 text-goldlight border border-amber-500/35">
+            <i class="fa-solid fa-utensils text-gold"></i> Grand Event &amp; Party Catering
           </span>
-          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink leading-tight">
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cream leading-tight">
             Royal Wedding, Function &amp; Party Catering in Badvel
           </h2>
-          <p class="font-telugu text-base sm:text-lg font-bold text-spice">
+          <p class="font-telugu text-base sm:text-lg font-bold text-goldlight">
             పెళ్లిళ్లు, పుట్టినరోజు వేడుకలు మరియు ఫంక్షన్లకు మా వద్ద అత్యుత్తమ క్యాటరింగ్ సదుపాయం కలదు.
           </p>
-          <p class="text-muted text-sm sm:text-base leading-relaxed">
+          <p class="text-taupe text-sm sm:text-base leading-relaxed">
             From intimate family gatherings of 25 guests to grand celebrations of 300+ guests, Guma Gumalu delivers piping-hot Chicken Dum Biryani, Mutton Dum Biryani, Sunday Chitti Muthyala Specials, Starters, and Veg Banquets right to your venue.
           </p>
 
-          <div class="grid grid-cols-2 gap-3.5 pt-2">
-            <div class="bg-white/90 p-4 rounded-2xl border border-amber-200/80 shadow-sm">
-              <i class="fa-solid fa-drumstick-bite text-spice text-xl mb-1.5"></i>
-              <h4 class="font-bold text-sm text-ink">Veg &amp; Non-Veg Packages</h4>
-              <p class="text-xs text-muted mt-0.5">Custom menus starting ₹220/plate</p>
+          <!-- Interactive Catering Dropdown Accordions -->
+          <div class="space-y-2.5 pt-2">
+            <div class="rounded-2xl bg-espresso/90 border border-amber-500/25 overflow-hidden">
+              <button type="button" onclick="toggleFaqDropdown(1)"
+                      class="w-full flex items-center justify-between px-4 py-3.5 text-left text-sm font-bold text-cream hover:text-goldlight">
+                <span><i class="fa-solid fa-crown text-gold mr-2"></i>Royal Biryani &amp; Starter Banquet Packages</span>
+                <i id="faq-icon-1" class="fa-solid fa-chevron-down text-xs text-gold transition-transform duration-300"></i>
+              </button>
+              <div id="faq-panel-1" class="dropdown-panel">
+                <div class="dropdown-inner px-4 pb-3.5 text-xs text-taupe leading-relaxed">
+                  Includes choice of Chicken Dum Biryani, Mutton Dum Biryani, or Sunday Chitti Muthyala Biryani, paired with Chicken 555, Raita, Mirchi Ka Salan, and Sweet. Custom Veg &amp; Non-Veg menus available.
+                </div>
+              </div>
             </div>
-            <div class="bg-white/90 p-4 rounded-2xl border border-amber-200/80 shadow-sm">
-              <i class="fa-solid fa-truck-fast text-amber-600 text-xl mb-1.5"></i>
-              <h4 class="font-bold text-sm text-ink">On-Time Venue Delivery</h4>
-              <p class="text-xs text-muted mt-0.5">Across Badvel &amp; nearby villages</p>
+
+            <div class="rounded-2xl bg-espresso/90 border border-amber-500/25 overflow-hidden">
+              <button type="button" onclick="toggleFaqDropdown(2)"
+                      class="w-full flex items-center justify-between px-4 py-3.5 text-left text-sm font-bold text-cream hover:text-goldlight">
+                <span><i class="fa-solid fa-truck-fast text-spice mr-2"></i>Badvel &amp; Surrounding Villages Venue Delivery</span>
+                <i id="faq-icon-2" class="fa-solid fa-chevron-down text-xs text-gold transition-transform duration-300"></i>
+              </button>
+              <div id="faq-panel-2" class="dropdown-panel">
+                <div class="dropdown-inner px-4 pb-3.5 text-xs text-taupe leading-relaxed">
+                  Hot insulated handi delivery across Badvel town, Chinthaputhayapalli, and nearby function halls with on-time scheduling via our direct catering desk on 90522 22525.
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="pt-2">
             <a href="https://wa.me/919052222525?text=Hello%20Guma%20Gumalu%20Catering%20Team!%20I%20want%20to%20enquire%20about%20Catering%20Services."
                target="_blank" rel="noopener"
-               class="touch-pop inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3.5 rounded-2xl shadow-3d">
+               class="touch-pop inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-2xl shadow-3d-dark">
               <i class="fa-brands fa-whatsapp text-xl"></i>
               <span>Direct Catering WhatsApp: 9052222525</span>
             </a>
@@ -723,271 +799,4 @@
 
         <!-- Right Interactive Catering Instant Quote -> Direct WhatsApp -->
         <div class="lg:col-span-6">
-          <div class="bg-white rounded-[30px] p-6 sm:p-8 border border-amber-200 shadow-3d">
-            <div class="flex items-center justify-between mb-5">
-              <div>
-                <h3 class="font-display text-xl font-extrabold text-ink">Instant Catering WhatsApp Booking</h3>
-                <p class="text-xs text-muted">Customize your event details &amp; send directly to 9052222525</p>
-              </div>
-              <span class="w-10 h-10 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold">
-                <i class="fa-solid fa-calculator"></i>
-              </span>
-            </div>
-
-            <div class="space-y-4">
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Event Type</label>
-                <select id="cat-event" class="w-full bg-ivory border border-amber-200 rounded-xl px-4 py-3 text-sm font-semibold text-ink focus:outline-none focus:border-amber-500">
-                  <option value="Birthday / Family Party">Birthday / Family Party</option>
-                  <option value="Wedding / Engagement Function">Wedding / Engagement Function</option>
-                  <option value="Office / College Gathering">Office / College Gathering</option>
-                  <option value="Sunday Special Feast">Sunday Special Chitti Muthyala Feast</option>
-                </select>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Menu Preference</label>
-                  <select id="cat-type" class="w-full bg-ivory border border-amber-200 rounded-xl px-4 py-3 text-sm font-semibold text-ink focus:outline-none focus:border-amber-500">
-                    <option value="Non-Veg & Veg Combo">Non-Veg &amp; Veg Combo</option>
-                    <option value="Pure Non-Veg Biryani Feast">Pure Non-Veg Biryani Feast</option>
-                    <option value="Pure Vegetarian Banquet">Pure Vegetarian Banquet</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Event Date</label>
-                  <input id="cat-date" type="date" class="w-full bg-ivory border border-amber-200 rounded-xl px-4 py-3 text-sm font-semibold text-ink focus:outline-none focus:border-amber-500" />
-                </div>
-              </div>
-
-              <div>
-                <div class="flex justify-between text-xs font-bold mb-1.5">
-                  <span class="uppercase tracking-wider text-muted">Number of Guests (Plates)</span>
-                  <span id="cat-guests-display" class="text-spice text-sm font-extrabold">60 Guests</span>
-                </div>
-                <input id="cat-guests" type="range" min="20" max="300" step="10" value="60"
-                       oninput="document.getElementById('cat-guests-display').textContent = this.value + ' Guests'"
-                       class="w-full accent-orange-600 cursor-pointer" />
-                <div class="flex justify-between text-[11px] text-muted mt-1">
-                  <span>20 Plates</span>
-                  <span>150 Plates</span>
-                  <span>300+ Plates</span>
-                </div>
-              </div>
-
-              <button type="button" onclick="sendCateringWhatsApp()"
-                      class="touch-pop w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white font-extrabold text-sm sm:text-base shadow-lg flex items-center justify-center gap-2.5">
-                <i class="fa-brands fa-whatsapp text-xl"></i>
-                <span>Send Catering Enquiry on WhatsApp</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- GOOGLE MAPS INFORMATION, REVIEWS & SOCIAL MEDIA SECTION -->
-  <section id="location" class="py-14 sm:py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-8">
-
-        <!-- Left Column: Verified Google Maps Details & Social Links -->
-        <div class="lg:col-span-5 space-y-6">
-          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-amber-200 shadow-3d space-y-5">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="text-xs font-extrabold uppercase tracking-wider text-spice">Verified Google Maps Listing</span>
-                <h2 class="font-display text-2xl font-extrabold text-ink mt-1">Guma Gumalu A/C Family Restaurant</h2>
-                <p class="font-telugu text-sm font-bold text-amber-800">ఘుమ ఘుమలు A / C ఫ్యామిలీ రెస్టారెంట్</p>
-              </div>
-              <div class="text-right bg-amber-50 px-3 py-2 rounded-2xl border border-amber-200">
-                <div class="font-extrabold text-lg text-ink flex items-center justify-end gap-1">
-                  <span>3.6</span>
-                  <i class="fa-solid fa-star text-amber-500 text-sm"></i>
-                </div>
-                <span class="text-[11px] font-semibold text-muted">386 Reviews</span>
-              </div>
-            </div>
-
-            <div class="space-y-3.5 text-sm">
-              <div class="flex items-start gap-3">
-                <i class="fa-solid fa-location-dot text-spice text-base mt-1"></i>
-                <div>
-                  <p class="font-bold text-ink">Address</p>
-                  <p class="text-muted">P3RC+XPV, SH 57, Chinthaputhayapalli, Badvel, Andhra Pradesh 516233</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3">
-                <i class="fa-solid fa-clock text-amber-600 text-base mt-1"></i>
-                <div>
-                  <p class="font-bold text-ink">Opening Hours</p>
-                  <p class="text-muted">Monday – Sunday: 11:00 AM – 10:30 PM</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3">
-                <i class="fa-brands fa-whatsapp text-emerald-600 text-lg mt-0.5"></i>
-                <div>
-                  <p class="font-bold text-ink">WhatsApp Orders &amp; Catering</p>
-                  <a href="https://wa.me/919052222525" target="_blank" rel="noopener" class="text-emerald-700 font-extrabold hover:underline">+91 90522 22525</a>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3">
-                <i class="fa-solid fa-phone text-spice text-base mt-1"></i>
-                <div>
-                  <p class="font-bold text-ink">Restaurant Landline / Mobile</p>
-                  <a href="tel:+919666077787" class="text-ink font-bold hover:text-spice">096660 77787</a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Social Media & Maps Action Buttons -->
-            <div class="pt-2 space-y-2.5">
-              <a href="https://www.instagram.com/gumagumalu_badvel_"
-                 target="_blank" rel="noopener"
-                 class="touch-pop w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-amber-500 via-pink-600 to-purple-600 text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-md">
-                <i class="fa-brands fa-instagram text-lg"></i>
-                <span>Follow @gumagumalu_badvel_ on Instagram</span>
-              </a>
-
-              <div class="grid grid-cols-2 gap-2.5">
-                <a href="https://www.google.com/maps/search/?api=1&query=Guma+Gumalu+A%2FC+Family+Restaurant+Badvel"
-                   target="_blank" rel="noopener"
-                   class="touch-pop py-2.5 px-3 rounded-xl bg-cream hover:bg-amber-100 border border-amber-300 text-ink font-bold text-xs flex items-center justify-center gap-1.5">
-                  <i class="fa-solid fa-diamond-turn-right text-spice"></i> Get Directions
-                </a>
-                <a href="https://wa.me/919052222525"
-                   target="_blank" rel="noopener"
-                   class="touch-pop py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-800 font-bold text-xs flex items-center justify-center gap-1.5">
-                  <i class="fa-brands fa-whatsapp text-emerald-600"></i> WhatsApp Us
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column: Interactive Google Map Embed + Highlighted Guest Reviews -->
-        <div class="lg:col-span-7 space-y-6">
-          <!-- Embedded Map -->
-          <div class="rounded-3xl overflow-hidden border border-amber-200 shadow-3d bg-white h-72 sm:h-80">
-            <iframe
-              title="Guma Gumalu A/C Family Restaurant Badvel Location"
-              src="https://www.google.com/maps?q=Guma+Gumalu+A/C+Family+Restaurant+Badvel&output=embed"
-              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-
-          <!-- Customer Highlights from Google Maps -->
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div class="bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-bold text-sm text-ink">Vinodkumar Anamala</span>
-                <span class="text-amber-500 text-xs font-bold">★★★★★</span>
-              </div>
-              <p class="text-xs text-muted leading-relaxed">
-                "Tasty food and budget friendly, nice service. Great place for biryani in Badvel."
-              </p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-5 border border-amber-200/80 shadow-sm">
-              <div class="flex items-center justify-between mb-2">
-                <span class="font-bold text-sm text-ink">Kalyan Teja • Local Guide</span>
-                <span class="text-amber-500 text-xs font-bold">★★★★★</span>
-              </div>
-              <p class="text-xs text-muted leading-relaxed">
-                "Good taste and better ambience than many in the vicinity. Separate A/C family dining experience."
-              </p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="bg-cream border-t border-amber-200/90 pt-12 pb-24 sm:pb-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-amber-200/70">
-        <div class="text-center md:text-left">
-          <h3 class="font-display text-xl font-extrabold text-ink">Guma Gumalu A/C Family Restaurant</h3>
-          <p class="font-telugu text-sm font-bold text-spice">ఘుమ ఘుమలు A / C ఫ్యామిలీ రెస్టారెంట్ • బద్వేల్</p>
-          <p class="text-xs text-muted mt-1">SH 57, Chinthaputhayapalli, Badvel, Andhra Pradesh 516233</p>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-center gap-3">
-          <a href="https://wa.me/919052222525" target="_blank" rel="noopener"
-             class="touch-pop inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow">
-            <i class="fa-brands fa-whatsapp text-base"></i> 90522 22525
-          </a>
-          <a href="http://zoma.to/r/21894021" onclick="openZomatoApp(event)" target="_blank" rel="noopener"
-             class="touch-pop inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-red-600 text-white text-xs font-bold shadow">
-            <i class="fa-solid fa-utensils"></i> Zomato
-          </a>
-          <a href="https://www.instagram.com/gumagumalu_badvel_" target="_blank" rel="noopener"
-             class="touch-pop inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-amber-300 text-ink text-xs font-bold shadow-sm">
-            <i class="fa-brands fa-instagram text-pink-600 text-base"></i> @gumagumalu_badvel_
-          </a>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-2">
-        <p>© 2026 Guma Gumalu A/C Family Restaurant, Badvel. All rights reserved.</p>
-        <p>Open Daily: 11:00 AM – 10:30 PM • Dine-In • Takeaway • Delivery • Catering</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MOBILE FLOATING QUICK DOCK (WHATSAPP + ZOMATO + CALL) -->
-  <div class="fixed bottom-3 left-3 right-3 z-40 sm:hidden">
-    <div class="bg-white/95 backdrop-blur-xl border border-amber-300 rounded-2xl p-2 shadow-3d grid grid-cols-3 gap-2">
-      <a href="https://wa.me/919052222525?text=Hi%20Guma%20Gumalu!%20I%20want%20to%20order."
-         target="_blank" rel="noopener"
-         class="touch-pop flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-extrabold">
-        <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
-      </a>
-      <a href="http://zoma.to/r/21894021" onclick="openZomatoApp(event)"
-         target="_blank" rel="noopener"
-         class="touch-pop flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-red-600 text-white text-xs font-extrabold">
-        <span>Zomato App</span>
-      </a>
-      <a href="tel:+919666077787"
-         class="touch-pop flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-amber-100 text-ink text-xs font-extrabold border border-amber-300">
-        <i class="fa-solid fa-phone text-spice"></i> Call Now
-      </a>
-    </div>
-  </div>
-
-  <!-- INTERACTIVE JAVASCRIPT ENGINE -->
-  <script>
-    // 1. HERO 3D PLATTER SWITCHER DATA
-    const heroDishes = [
-      {
-        title: "Chicken Lollipop Biryani",
-        telugu: "చికెన్ లాలిపాప్ బిర్యానీ",
-        price: "₹260",
-        badge: "Maps #1 Bestseller",
-        img: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=85"
-      },
-      {
-        title: "Royal Mutton Dum Biryani",
-        telugu: "స్పెషల్ మటన్ దమ్ బిర్యానీ",
-        price: "₹340",
-        badge: "Most Reviewed Dish",
-        img: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85"
-      },
-      {
-        title: "Fiery Chicken 555",
-        telugu: "చికెన్ 555 స్పెషల్ స్టార్టర్",
-        price: "₹240",
-        badge: "Maps Highlight Starter",
-        img: "https://images.unsplash.com/photo-1610057099443-fde8c9d509f9?auto=format&fit=crop&w=900&q=85"
-      },
-      {
-        title: "Chitti Muthyala Mutton Dum",
+          <div class
